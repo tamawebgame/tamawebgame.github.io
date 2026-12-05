@@ -22,12 +22,12 @@
       );
 
       // image.src = `assets/post-images/${post.image ?? "lg.png"}`;
-      image.src = `https://tamawebgame.github.io/blog/post-images/${post.image ?? "lg.png"}`;
+      image.src = post.image;
       subTitle.textContent = post.subTitle || '-';
       title.textContent = post.title || '-';
 
       component.onclick = () => {
-        window.location.href = `blog?post=${post.title}`;
+        window.location.href = post.url;
       };
 
       postsContainer.appendChild(component);
