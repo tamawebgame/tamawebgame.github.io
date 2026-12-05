@@ -21,7 +21,6 @@
         ".postContainer__infoContainer__title"
       );
 
-      // image.src = `assets/post-images/${post.image ?? "lg.png"}`;
       image.src = post.image;
       subTitle.textContent = post.subTitle || '-';
       title.textContent = post.title || '-';
